@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gguf-fit"
+dynamic = ["version"]
+description = "Will this GGUF model fit my GPU? Estimate llama.cpp VRAM use, -ngl and max context from the file header."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["gguf", "llama.cpp", "vram", "llm", "gpu", "kv-cache"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/DY-AGENT/gguf-fit"
+
+[project.scripts]
+gguf-fit = "gguf_fit.cli:main"
+
+[tool.setuptools]
+packages = ["gguf_fit"]
+
+[tool.setuptools.dynamic]
+version = { attr = "gguf_fit.__version__" }
