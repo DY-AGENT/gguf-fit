@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = "Will this GGUF model fit my GPU? Estimate llama.cpp VRAM use, -ngl and max context from the file header."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 keywords = ["gguf", "llama.cpp", "vram", "llm", "gpu", "kv-cache"]
 classifiers = [
   "Programming Language :: Python :: 3",

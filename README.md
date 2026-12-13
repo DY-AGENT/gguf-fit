@@ -4,7 +4,7 @@
 
 `gguf-fit` reads only the header of a `.gguf` file (milliseconds, even for a 30 GB model) and estimates how much GPU memory llama.cpp will use: weights, KV cache, recurrent state, and compute buffer. It then tells you the largest `-ngl` and the largest context that fit in your budget.
 
-- No dependencies: pure Python standard library, Python 3.9+
+- No dependencies: pure Python standard library, Python 3.10+
 - Understands sliding-window attention (Gemma), shared-KV layers (Gemma 4), hybrid attention + recurrent layers (Qwen3.5, Mamba-style), GQA, MLA, tied embeddings, and quantized KV cache (`q8_0`, `q4_0`, …)
 - Reads free VRAM from `nvidia-smi` automatically, or takes `--vram 8G`
 
