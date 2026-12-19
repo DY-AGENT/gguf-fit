@@ -1,5 +1,9 @@
 # gguf-fit
 
+[![tests](https://github.com/DY-AGENT/gguf-fit/actions/workflows/test.yml/badge.svg)](https://github.com/DY-AGENT/gguf-fit/actions/workflows/test.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 **Find out whether a GGUF model fits your GPU before you download half of it into VRAM and crash.**
 
 `gguf-fit` reads only the header of a `.gguf` file (milliseconds, even for a 30 GB model) and estimates how much GPU memory llama.cpp will use: weights, KV cache, recurrent state, and compute buffer. It then tells you the largest `-ngl` and the largest context that fit in your budget.
